@@ -1,0 +1,172 @@
+{
+  "registered_agents": [
+    {
+      "url": "http://mock-sentiment-agent:8000",
+      "name": "情感分析Agent",
+      "version": "1.0.0",
+      "description": "分析文本的情感倾向，支持中文和英文",
+      "endpoints": [
+        {
+          "name": "get_tools",
+          "method": "GET",
+          "url": "/api/tools",
+          "description": "Get list of all available tools",
+          "parameters": []
+        },
+        {
+          "name": "get_tool_info",
+          "method": "GET",
+          "url": "/api/tool/info",
+          "description": "Get detailed information about a specific tool",
+          "parameters": [
+            {
+              "name": "name",
+              "type": "string",
+              "required": true,
+              "description": "Tool name"
+            }
+          ]
+        },
+        {
+          "name": "execute_tool",
+          "method": "POST",
+          "url": "/api/tool",
+          "description": "Execute a specific tool",
+          "parameters": [
+            {
+              "name": "name",
+              "type": "string",
+              "required": true,
+              "description": "Tool name"
+            },
+            {
+              "name": "params",
+              "type": "object",
+              "required": false,
+              "description": "Tool execution parameters"
+            }
+          ]
+        },
+        {
+          "name": "get_docs",
+          "method": "GET",
+          "url": "/api/docs",
+          "description": "Get API documentation",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "url": "http://mock-text-agent:8000",
+      "name": "文本分析Agent",
+      "version": "1.0.0",
+      "description": "分析文本内容，提取关键信息、主题和实体",
+      "endpoints": [
+        {
+          "name": "get_tools",
+          "method": "GET",
+          "url": "/api/tools",
+          "description": "获取所有可用工具列表",
+          "parameters": []
+        },
+        {
+          "name": "get_tool_info",
+          "method": "GET",
+          "url": "/api/tool/info",
+          "description": "获取指定工具的详细信息",
+          "parameters": [
+            {
+              "name": "name",
+              "type": "string",
+              "required": true,
+              "description": "工具名称"
+            }
+          ]
+        },
+        {
+          "name": "execute_tool",
+          "method": "POST",
+          "url": "/api/tool",
+          "description": "执行指定工具",
+          "parameters": [
+            {
+              "name": "name",
+              "type": "string",
+              "required": true,
+              "description": "工具名称"
+            },
+            {
+              "name": "params",
+              "type": "object",
+              "required": false,
+              "description": "工具执行参数"
+            }
+          ]
+        },
+        {
+          "name": "get_docs",
+          "method": "GET",
+          "url": "/api/docs",
+          "description": "获取API文档",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "url": "http://mock-research-agent:8000",
+      "name": "研究Agent",
+      "version": "1.0.0",
+      "description": "进行主题研究，收集和整理相关信息",
+      "endpoints": [
+        {
+          "name": "get_tools",
+          "method": "GET",
+          "url": "/api/tools",
+          "description": "获取所有可用工具列表",
+          "parameters": []
+        },
+        {
+          "name": "get_tool_info",
+          "method": "GET",
+          "url": "/api/tool/info",
+          "description": "获取指定工具的详细信息",
+          "parameters": [
+            {
+              "name": "name",
+              "type": "string",
+              "required": true,
+              "description": "工具名称"
+            }
+          ]
+        },
+        {
+          "name": "execute_tool",
+          "method": "POST",
+          "url": "/api/tool",
+          "description": "执行指定工具",
+          "parameters": [
+            {
+              "name": "name",
+              "type": "string",
+              "required": true,
+              "description": "工具名称"
+            },
+            {
+              "name": "params",
+              "type": "object",
+              "required": false,
+              "description": "工具执行参数"
+            }
+          ]
+        },
+        {
+          "name": "get_docs",
+          "method": "GET",
+          "url": "/api/docs",
+          "description": "获取API文档",
+          "parameters": []
+        }
+      ]
+    }
+  ]
+}
